@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>NFA to DFA Converter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="main">
+
+  <div class="card">
+
+    <h1> NFA → DFA Converter</h1>
+    <p class="subtitle">Subset Construction Method</p>
+
+    <img src="https://cdn-icons-png.flaticon.com/512/2103/2103633.png" class="banner">
+
+    <p class="label">Enter NFA transitions:</p>
+    <textarea id="nfaInput" placeholder="q0,a=q0 q1&#10;q0,b=q0&#10;q1,b=q2"></textarea>
+
+    <button onclick="convert()">Convert</button>
+
+    <div class="output">
+      <h2>DFA States</h2>
+      <div id="states"></div>
+
+      <h2>DFA Transitions</h2>
+      <div id="transitions"></div>
+    </div>
+
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
